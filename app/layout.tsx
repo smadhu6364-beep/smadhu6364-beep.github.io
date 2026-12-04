@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Instrument_Serif } from "next/font/google";
+import { manrope, instrumentSerif } from "@/lib/fonts";
 import "./globals.css";
 
-const inter = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700"], display: "swap", variable: "--font-inter" });
-const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], display: "swap", variable: "--font-serif" });
+const inter = manrope;
+const serif = instrumentSerif;
 
 const SITE = "https://madhu.is-a.dev";
 const TITLE = "Madhu Sudhan · Data analyst in Dublin";
