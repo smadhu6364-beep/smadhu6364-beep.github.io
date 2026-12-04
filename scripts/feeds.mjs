@@ -42,4 +42,7 @@ try { const d = await dublin(); if (d.length) result.dublin = d; } catch (e) { c
 try { const t = await tech(); if (t.length) result.tech = t; } catch (e) { console.warn("feeds: tech news skipped:", e.message); }
 if (result.dublin !== previous.dublin || result.tech !== previous.tech) result.updated = new Date().toISOString();
 fs.writeFileSync(OUT, JSON.stringify(result, null, 2) + "\n");
+// Craic app reads the same headlines from the site (same origin, no CORS).
+fs.mkdirSync(path.resolve("public/craic"), { recursive: true });
+fs.writeFileSync(path.resolve("public/craic/trends.json"), JSON.stringify({ dublin: result.dublin, updated: result.updated }) + "\n");
 console.log(`feeds: ${result.dublin.length} Dublin, ${result.tech.length} tech (updated ${result.updated})`);
