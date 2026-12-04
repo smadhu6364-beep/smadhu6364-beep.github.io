@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Craic</title>
+<link rel="icon" href="/craic/icon-192.png">
+<style>
+  :root { --bg:#f2f2f7; --card:#fff; --fg:#111; --muted:#666; --accent:#0a84ff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#000; --card:#1c1c1e; --fg:#f2f2f7; --muted:#aaa; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:520px; margin:0 auto; padding:40px max(16px, env(safe-area-inset-left)) 40px; }
+  .top { display:flex; gap:16px; align-items:center; }
+  .top img { width:72px; height:72px; border-radius:18px; }
+  h1 { margin:0; font-size:28px; }
+  p.sub { margin:4px 0 0; color:var(--muted); }
+  .card { background:var(--card); border-radius:16px; padding:20px; margin-top:20px; }
+  h2 { margin:0 0 8px; font-size:18px; }
+  a.btn { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:14px; border-radius:12px; margin:12px 0; }
+  a.btn.alt { background:transparent; color:var(--accent); border:1.5px solid var(--accent); }
+  ol { padding-left:20px; margin:8px 0 0; } li { margin:4px 0; }
+  .muted { color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <img src="/craic/icon-512.png" alt="">
+    <div><h1>Craic</h1><p class="sub">Shifts, free time, trips and bills for your crew.</p></div>
+  </div>
+
+  <div class="card">
+    <h2>Android</h2>
+    <a class="btn" href="/craic-app/Craic.apk">Download Craic for Android (4 MB)</a>
+    <ol>
+      <li>Open the downloaded <b>Craic.apk</b>.</li>
+      <li>If Android asks, allow <b>Install unknown apps</b> for your browser, then tap <b>Install</b>.</li>
+      <li>Play Protect may warn because the app is not from the Play Store. Tap <b>More details</b> then <b>Install anyway</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Mac</h2>
+    <a class="btn alt" href="/craic/">Open Craic</a>
+    <ol>
+      <li><b>Safari:</b> File menu, then <b>Add to Dock</b>. Craic appears in Applications and the Dock.</li>
+      <li><b>Chrome:</b> click the install icon at the right of the address bar.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>iPhone</h2>
+    <a class="btn alt" href="/craic/">Open Craic</a>
+    <ol><li>In Safari tap <b>Share</b>, then <b>Add to Home Screen</b>.</li></ol>
+  </div>
+
+  <p class="muted">Invite-only app for our crew. Your data stays on your phone until the shared crew server is switched on.</p>
+</main>
+</body>
+</html>
