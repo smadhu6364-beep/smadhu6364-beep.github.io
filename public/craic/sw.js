@@ -1,7 +1,7 @@
 // Craic service worker: makes the app installable and lets it open offline.
 // App files: network first, fall back to the cached copy. Data (Supabase) and
 // map tiles are never cached here, so you never see someone's old location.
-const CACHE = "craic-v2";
+const CACHE = "craic-v3";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "manifest.webmanifest", "icon.svg"])));
   self.skipWaiting();
