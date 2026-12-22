@@ -33,6 +33,26 @@ const demoEmbed = (p: { id: string; demo?: string }) => (p.demo === "/dashboard/
 
 const BADGES = [
   {
+    role: "Journal paper",
+    org: "IEEE Access",
+    when: "Dec 2026",
+    title: "Rethinking Juliet: Label Validity, Structural Shortcuts, and Transfer in Learned Vulnerability Detection",
+    note: "Peer-reviewed, with Kruthik Jadhav. When a model scores well on Juliet, has it learned the bug, or just how the test files were written? We measured that gap.",
+    cta: "Read on IEEE Xplore",
+    href: "https://ieeexplore.ieee.org/document/11851835/",
+    color: "#ffb4c8",
+  },
+  {
+    role: "Conference paper",
+    org: "IEEE CSNet 2026",
+    when: "Dec 2026",
+    title: "Benchmark Artefacts in Automated Vulnerability Detection: A Diagnostic Study of the Juliet C/C++ Test Suite",
+    note: "Peer-reviewed, with Kruthik Jadhav. The diagnostic study behind the journal paper.",
+    cta: "Read on IEEE Xplore",
+    href: "https://ieeexplore.ieee.org/document/11811344/",
+    color: "#c9b6ff",
+  },
+  {
     role: "Author",
     org: "HackerNoon",
     when: "Oct 2026",
@@ -149,7 +169,7 @@ export default function LaplandHome({ display, sans, mono }: { display: string; 
   const TERMINAL: [string, string[]][] = [
     ["whoami", ["data analyst · dublin · open to roles in ireland"]],
     ["cat stack.txt", ["SQL  Python  Power BI  Excel  DuckDB  pandas"]],
-    ["ls proof/", ["irish-property-sql/  · 812,018 sales", "llm-benchmark/       · 456 tests", "hackernoon.md        · published"]],
+    ["ls proof/", ["irish-property-sql/  · 812,018 sales", "llm-benchmark/       · 456 tests", "ieee-papers/         · 2 published", "hackernoon.md        · published"]],
     ["cat education.txt", [`MSc Business Analytics, DCU (${msc.dates})`, "BE Computer Science, DSATM (2019 – 2023)"]],
   ];
 

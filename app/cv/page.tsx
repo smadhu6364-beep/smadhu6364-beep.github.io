@@ -76,6 +76,14 @@ export default function CV() {
           ))}
         </section>
 
+        <section className="mt-8 print:mt-4" aria-labelledby="cv-pubs">
+          <h2 id="cv-pubs" className="label border-b border-line pb-2 !text-ink print:border-neutral-300">Publications</h2>
+          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
+            <li>K. Jadhav, <strong>M. Sudhan</strong>. Rethinking Juliet: Label Validity, Structural Shortcuts, and Transfer in Learned Vulnerability Detection. <em>IEEE Access</em>, 2026. <a className="underline" href="https://ieeexplore.ieee.org/document/11851835/">IEEE Xplore</a></li>
+            <li>K. Jadhav, <strong>M. Sudhan</strong>. Benchmark Artefacts in Automated Vulnerability Detection: A Diagnostic Study of the Juliet C/C++ Test Suite. <em>CSNet 2026</em> (IEEE). <a className="underline" href="https://ieeexplore.ieee.org/document/11811344/">IEEE Xplore</a></li>
+          </ul>
+        </section>
+
         <section className="mt-8 print:mt-4" aria-labelledby="cv-skills">
           <h2 id="cv-skills" className="label border-b border-line pb-2 !text-ink print:border-neutral-300">Skills</h2>
           <dl className="mt-2 space-y-1 text-sm">
