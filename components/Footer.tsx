@@ -17,6 +17,7 @@ export default function Footer() {
         <ul className="flex flex-wrap items-center gap-x-5 gap-y-1">
           <li><a className="inline-flex min-h-10 items-center hover:text-ink" href={profile.github} target="_blank" rel="noreferrer">GitHub</a></li>
           <li><a className="inline-flex min-h-10 items-center hover:text-ink" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
+          <li><a className="inline-flex min-h-10 items-center hover:text-ink" href={profile.scholar} target="_blank" rel="noreferrer">Google Scholar</a></li>
           <li><Link className="inline-flex min-h-10 items-center hover:text-ink" href="/cv/">Résumé</Link></li>
           <li><SoundToggle /></li>
         </ul>

@@ -17,6 +17,7 @@ export const profile = {
   githubHandle: "smadhu6364-beep",
   linkedin: "https://www.linkedin.com/in/madhu-sudhan-a966b3225/",
   linkedinHandle: "madhu-sudhan-a966b3225",
+  scholar: "https://scholar.google.com/citations?user=rp4-5JAAAAAJ",
   positioning:
     "Two years in travel operations in Bengaluru (Trip Factory, Thomas Cook), now an MSc Business Analytics student at DCU building SQL, Python and LLM projects. I'm looking for data analyst roles in Ireland.",
 };

@@ -226,6 +226,7 @@ export default function LaplandHome({ display, sans, mono }: { display: string; 
             <a href="/cv" className={pill}>CV ↗</a>
             <a href={profile.github} target="_blank" rel="noreferrer" className={pill}>GitHub ↗</a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer" className={pill}>LinkedIn ↗</a>
+            <a href={profile.scholar} target="_blank" rel="noreferrer" className={pill}>Scholar ↗</a>
             <a href={`mailto:${profile.email}`} className={pill}>Email</a>
           </div>
         </section>
@@ -555,6 +556,7 @@ export default function LaplandHome({ display, sans, mono }: { display: string; 
           <div className={`${mono} flex flex-col gap-1 text-sm`}>
             <a href={`mailto:${profile.email}`} className="underline-offset-4 hover:underline">{profile.email}</a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer" className="underline-offset-4 hover:underline">LinkedIn ↗</a>
+            <a href={profile.scholar} target="_blank" rel="noreferrer" className="underline-offset-4 hover:underline">Google Scholar ↗</a>
             <a href="/cv" className="underline-offset-4 hover:underline">CV ↗</a>
           </div>
         </section>

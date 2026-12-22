@@ -28,7 +28,8 @@ export default function CV() {
           <p className="mt-1 text-muted print:text-neutral-700">
             {profile.location} · <a className="underline" href={`mailto:${profile.email}`}>{profile.email}</a> ·{" "}
             <a className="underline" href={profile.github}>github.com/{profile.githubHandle}</a> ·{" "}
-            <a className="underline" href={profile.linkedin}>linkedin.com/in/{profile.linkedinHandle}</a>
+            <a className="underline" href={profile.linkedin}>linkedin.com/in/{profile.linkedinHandle}</a> ·{" "}
+            <a className="underline" href={profile.scholar}>Google Scholar</a>
           </p>
           <p className="mt-4 text-[17px] leading-relaxed print:text-[10.5pt]">{profile.positioning}</p>
         </header>
