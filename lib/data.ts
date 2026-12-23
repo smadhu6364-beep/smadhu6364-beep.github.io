@@ -119,7 +119,7 @@ const allProjects: Project[] = [
     image: { src: "/projects/irish-retail-forecast.webp", alt: "Actual and forecast CSO retail sales index for all retail, food, department stores and clothing", w: 1144, h: 640 },
     detail: [
       "Real CSO data (RSM08, to Oct 2026); 2021 lockdown months left out of training. Four methods per sector, picked by an 18-month rolling back-test, never by fit to the past.",
-      "Best forecasts miss by 0.8% (all retail) and 1.2% (food) on average vs 3.0% and 3.7% for 'same month last year'; for clothing and electrical goods nothing beat that benchmark, and the report says so.",
+      "Best forecasts miss by 0.8% (all retail) and 1.2% (food) on average vs 3.0% and 3.7% for 'same month last year' (18-origin back-test). Chosen on the first 12 origins and scored only on the last 6, they still miss by 0.9% and 1.5% vs 3.8% and 2.8%; for clothing and electrical goods nothing beat that benchmark, and the report says so.",
       "Christmas 2026: all retail +5.3% (calibrated range +3.2% to +7.3%), pharmacy +8.4%, clothing flat. Ranges come from the models' real back-test errors because textbook intervals proved too wide.",
     ],
     note: "Real public data (CSO). Value index, so growth includes price inflation.",
