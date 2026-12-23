@@ -87,7 +87,7 @@ const BADGES = [
     org: "Dublin City University",
     when: "2026 – now",
     title: "MSc in Business Analytics",
-    note: "Statistics, Power BI, and machine learning in Python, after two years in operations in Bengaluru.",
+    note: "Statistics, Power BI, and machine learning in Python, after three years in operations in Bengaluru.",
     cta: "See my CV",
     href: "/cv",
     color: "#b9a6ff",
@@ -220,7 +220,7 @@ export default function LaplandHome({ display, sans, mono }: { display: string; 
             I used to fix booking mistakes for a living. Now I go looking for them in data.
           </h1>
           <p className="mt-4 max-w-xl text-[15px] leading-relaxed opacity-80">
-            Two years in travel operations in Bengaluru, now an MSc Business Analytics student at DCU. My latest project queries 812,018 Irish house sales in SQL and turns them into a dashboard. I&rsquo;m looking for data analyst roles in Ireland.
+            Three years in travel operations in Bengaluru, now an MSc Business Analytics student at DCU. My latest projects reconcile bank and ledger cash in SQL and forecast Irish retail sales from real CSO data, each checked against a back-test. I&rsquo;m looking for data analyst roles in Ireland.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             <a href="/cv" className={pill}>CV ↗</a>
@@ -338,9 +338,9 @@ export default function LaplandHome({ display, sans, mono }: { display: string; 
                       </button>
                     )}
                     <a href={cardHref(p)} {...(internal(p) ? {} : { target: "_blank", rel: "noreferrer" })} className={`${pill} border-[color:var(--lap-accent)] text-[color:var(--lap-accent)]`}>
-                      {p.id === "property-dashboard" ? "Open the dashboard →" : CASE_STUDIES.has(p.id) ? "Read the case study →" : "View the code ↗"}
+                      {p.id === "property-dashboard" ? "Open the dashboard →" : CASE_STUDIES.has(p.id) ? "Read the case study →" : ("codePrivate" in p && p.codePrivate) ? "See it on LinkedIn ↗" : "View the code ↗"}
                     </a>
-                    {internal(p) && (
+                    {internal(p) && !("codePrivate" in p && p.codePrivate) && (
                       <a href={p.repo} target="_blank" rel="noreferrer" className={pill}>Code ↗</a>
                     )}
                   </div>

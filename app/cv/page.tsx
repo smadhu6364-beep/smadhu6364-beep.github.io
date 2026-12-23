@@ -69,7 +69,7 @@ export default function CV() {
           {projects.map((p) => (
             <div key={p.id} className="mt-3 break-inside-avoid">
               <h3 className="font-semibold">
-                {p.name} · <a className="text-sm font-normal underline" href={p.repo}>{p.repo.replace("https://", "")}</a>{p.demo && <> · <a className="text-sm font-normal underline" href={p.demo}>live demo</a></>}
+                {p.name}{!p.codePrivate && <> · <a className="text-sm font-normal underline" href={p.repo}>{p.repo.replace("https://", "")}</a></>}{p.demo && <> · <a className="text-sm font-normal underline" href={p.demo}>live demo</a></>}
               </h3>
               <p className="text-sm">{p.detail.join(" ")}{p.note ? ` ${p.note}` : ""}</p>
               <p className="text-sm text-muted print:text-neutral-700">{p.stack.join(", ")}</p>

@@ -121,7 +121,7 @@ export default function Journey({ display, block }: { display: string; block: st
                       <span className="h-2.5 w-2.5 rounded-full bg-red" />
                       <span className="h-2.5 w-2.5 rounded-full bg-[#f5b301]" />
                       <span className="h-2.5 w-2.5 rounded-full bg-[#1f9d55]" />
-                      <span className="ml-2 truncate font-mono text-[9px] text-mist/50 sm:text-[10px]">{pr.repo.replace("https://", "")}</span>
+                      <span className="ml-2 truncate font-mono text-[9px] text-mist/50 sm:text-[10px]">{("codePrivate" in pr && pr.codePrivate) ? "private group repo" : pr.repo.replace("https://", "")}</span>
                     </div>
                     <div className="flex items-baseline gap-3 px-4 py-2.5 sm:block sm:p-5">
                       <p className={`${block} text-sm text-red`}>{String(i + 1).padStart(2, "0")}</p>

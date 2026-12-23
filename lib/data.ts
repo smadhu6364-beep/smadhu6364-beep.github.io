@@ -19,7 +19,7 @@ export const profile = {
   linkedinHandle: "madhu-sudhan-a966b3225",
   scholar: "https://scholar.google.com/citations?user=rp4-5JAAAAAJ",
   positioning:
-    "Two years in travel operations in Bengaluru (Trip Factory, Thomas Cook), now an MSc Business Analytics student at DCU building SQL, Python and LLM projects. I'm looking for data analyst roles in Ireland.",
+    "Three years in travel operations in Bengaluru (Trip Factory, Thomas Cook), now an MSc Business Analytics student at DCU building SQL, Python and LLM projects. I'm looking for data analyst roles in Ireland.",
 };
 
 export type Job = {
@@ -85,6 +85,8 @@ export type Project = {
   name: string;
   tagline: string;
   repo: string;
+  /** Code is in a private (group) repo: link goes elsewhere and no "Code" label is shown */
+  codePrivate?: boolean;
   stack: string[];
   detail: string[];
   note?: string;
@@ -160,7 +162,8 @@ const allProjects: Project[] = [
     id: "yelp-ml",
     name: "Which restaurants are about to get worse reviews?",
     tagline: "Predicting next year's rise in 1-2 star Yelp reviews, and checking whether ML beats a simple rule.",
-    repo: "https://github.com/smadhu6364-beep/baa1112-group3-ml",
+    repo: "https://www.linkedin.com/in/madhu-sudhan-a966b3225/details/projects/",
+    codePrivate: true,
     featured: true,
     kind: "Data & BI",
     credit: "DCU MSc group project (5 people); I built the cleaning, models and validation",
