@@ -106,6 +106,23 @@ export type ProjectKind = (typeof projectKinds)[number];
 
 const allProjects: Project[] = [
   {
+    id: "irish-retail-forecast",
+    name: "Irish Retail Sales Forecast",
+    tagline: "Will Irish shoppers spend more this Christmas, and where? Back-tested forecasts of the CSO Retail Sales Index for 8 sectors, turned into a stock-and-staff call.",
+    repo: "https://github.com/smadhu6364-beep/irish-retail-forecast",
+    featured: true,
+    kind: "Data & BI",
+    tags: ["Python", "pandas", "Statistics", "Data visualisation"],
+    stack: ["Python", "statsmodels (SARIMA, Holt-Winters)", "CSO PxStat API", "pytest"],
+    image: { src: "/projects/irish-retail-forecast.webp", alt: "Actual and forecast CSO retail sales index for all retail, food, department stores and clothing", w: 1144, h: 640 },
+    detail: [
+      "Real CSO data (RSM08, to Oct 2026); 2021 lockdown months left out of training. Four methods per sector, picked by an 18-month rolling back-test, never by fit to the past.",
+      "Best forecasts miss by 0.8% (all retail) and 1.2% (food) on average vs 3.0% and 3.7% for 'same month last year'; for clothing and electrical goods nothing beat that benchmark, and the report says so.",
+      "Christmas 2026: all retail +5.3% (calibrated range +3.2% to +7.3%), pharmacy +8.4%, clothing flat. Ranges come from the models' real back-test errors because textbook intervals proved too wide.",
+    ],
+    note: "Real public data (CSO). Value index, so growth includes price inflation.",
+  },
+  {
     id: "treasury-cash-ops",
     name: "Treasury Cash Ops",
     tagline: "Does the bank agree with our books, how much cash do we really have, and will any account run short in the next 13 weeks? A morning treasury toolkit for three fund accounts.",
