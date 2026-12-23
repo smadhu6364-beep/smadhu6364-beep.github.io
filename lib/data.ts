@@ -106,6 +106,22 @@ export type ProjectKind = (typeof projectKinds)[number];
 
 const allProjects: Project[] = [
   {
+    id: "treasury-cash-ops",
+    name: "Treasury Cash Ops",
+    tagline: "Does the bank agree with our books, how much cash do we really have, and will any account run short in the next 13 weeks? A morning treasury toolkit for three fund accounts.",
+    repo: "https://github.com/smadhu6364-beep/treasury-cash-ops",
+    featured: true,
+    kind: "Data & BI",
+    tags: ["Python", "SQL", "DuckDB", "pandas", "Statistics", "Data pipelines"],
+    stack: ["SQL", "DuckDB", "Python", "ECB Data API", "pytest"],
+    detail: [
+      "A 4-pass DuckDB SQL matcher reconciles 419 bank lines against 409 ledger items and sorts 44 breaks (12 timing, 6 wrong amounts, 8 unreleased payments, 2 duplicate payments, 16 bank-only lines), each with a next action; tests prove it finds every planted break with no false matches.",
+      "Daily cash position for EUR, USD and GBP accounts at real ECB reference rates (weekend rates carried forward): EUR 16.0m equivalent on 30 Nov 2026.",
+      "13-week liquidity forecast from LP notices plus a payment baseline, back-tested over 8 weeks: weekly error EUR 72k vs EUR 2.38m for a 'same as last week' guess; the tightest account (GBP) keeps GBP 397k headroom over its buffer.",
+    ],
+    note: "Synthetic fund and bank data; FX rates are real ECB fixings.",
+  },
+  {
     id: "benchmark",
     name: "LLM Risk Register Benchmark",
     tagline: "Can LLMs draft a project risk register from real planning documents?",
