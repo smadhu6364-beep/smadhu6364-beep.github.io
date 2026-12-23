@@ -189,6 +189,7 @@ const allProjects: Project[] = [
       "Irish Rail has live boards but no open delay history, so a GitHub Action saves a snapshot of 14 busy stations every 15 minutes.",
       "dbt models in DuckDB keep one final delay per train per station (row_number over a window) and drop trains still at their origin, which always report 0 minutes late.",
       "Compares DART vs other trains, weekday peak vs off-peak, and weekends vs weekdays with Mann-Whitney tests, bootstrap 95% intervals and effect sizes; the dashboard rebuilds every morning.",
+      "Found and fixed a midnight rollover bug in the API (75 trains reported ~1,440 min late): mean delay fell from 11.5 to 5.0 min, and the early finding that weekend trains run later reversed (3.7 vs 5.3 min). A dbt test now blocks it coming back.",
     ],
   },
   {
