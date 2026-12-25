@@ -19,7 +19,7 @@ export const profile = {
   linkedinHandle: "madhu-sudhan-a966b3225",
   scholar: "https://scholar.google.com/citations?user=rp4-5JAAAAAJ",
   positioning:
-    "Three years in travel operations in Bengaluru (Trip Factory, Thomas Cook), now an MSc Business Analytics student at DCU building SQL, Python and LLM projects. I'm looking for data analyst roles in Ireland.",
+    "Three years in travel operations in Bengaluru (TripFactory, Thomas Cook), now an MSc Business Analytics student at DCU building SQL, Python and LLM projects. I'm looking for data analyst roles in Ireland.",
 };
 
 export type Job = {
@@ -52,18 +52,34 @@ export const experience: Job[] = [
     ],
   },
   {
-    company: "Trip Factory",
-    role: "Operations Coordinator",
+    company: "TripFactory",
+    role: "Subject Matter Expert, NexusDMC",
     place: "Bengaluru",
-    dates: "Jul 2024 – Mar 2026",
-    length: "1 yr 9 mo",
-    start: "2024-07",
+    dates: "May 2024 – Mar 2026",
+    length: "1 yr 11 mo",
+    start: "2024-05",
     end: "2026-03",
-    tags: ["Customer service", "Query and complaint resolution", "Inventory checks", "Shift reporting", "Advanced Excel"],
+    tags: ["UAT testing", "JIRA", "Data quality", "Advanced Excel", "Confluence"],
     points: [
-      "Compiled daily shift figures into Excel tracking sheets that supervisors used to plan the week.",
-      "Ran stock checks and inventory reconciliation at set checkpoints.",
-      "Handled customer onboarding and card payment processing, and resolved complaints in a high-footfall setting.",
+      "Go-to person for the NexusDMC B2B booking platform: ran pre-launch checks, tested releases (UAT), and logged and retested bugs in JIRA across agile sprints.",
+      "Checked bookings, pricing and supplier data before go-live; traced errors in CRM and booking data and reported them to developers with clear examples.",
+      "Built package costings and prorated group pricing in Excel for B2B travel agents.",
+      "Wrote process documents in Confluence, tracked team service-level targets and trained new team members.",
+    ],
+  },
+  {
+    company: "TripFactory",
+    role: "Destination Expert",
+    place: "Bengaluru",
+    dates: "Oct 2023 – May 2024",
+    length: "8 months",
+    start: "2023-10",
+    end: "2024-05",
+    tags: ["Customer service", "CRM", "Supplier pricing"],
+    points: [
+      "Planned and handled international holiday bookings from enquiry to travel.",
+      "Kept supplier pricing sheets up to date and checked quotes for mistakes before they reached customers.",
+      "Tracked open requests in the CRM and reported system problems to the tech team.",
     ],
   },
   {
